@@ -36,8 +36,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/fcitx/xcb-imdkit
-        tag: 1.0.9
-        commit: 5a749718214ee2bcfec7751bd0087d101b9a7ab6
+        tag: 1.0.10
+        commit: e3e668f3261ca18ae2f6f0cb50fe8dc3dddcfb67
     cleanup:
       - /include
       - /lib/pkgconfig
@@ -104,8 +104,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/fcitx/fcitx5
-        tag: 5.1.23
-        commit: 409b8cfc70ff671a9af6b003d65e48e3939f2f9a
+        tag: 5.1.24
+        commit: 5094ebb4b44494d250ab54a3d283532d9d3b21dd
       - type: file
         url: https://download.fcitx-im.org/data/en_dict-20121020.tar.gz
         sha256: c44a5d7847925eea9e4d2d04748d442cd28dd9299a0b572ef7d91eac4f5a6ceb
@@ -127,16 +127,16 @@ modules:
     sources:
       - type: git
         url: https://github.com/fcitx/fcitx5-qt
-        tag: 5.1.16
-        commit: 501dafc3b01195b4c826cb57adb3d222cb4e552f
+        tag: 5.1.17
+        commit: f3fa34570bf399e63ca8a4800c94442bb0608157
   - name: fcitx5-configtool
     buildsystem: cmake-ninja
     builddir: true
     sources:
       - type: git
         url: https://github.com/fcitx/fcitx5-configtool
-        tag: 5.1.16
-        commit: 2441c3df9c1d0c652a983e79f4e7115f888bfdc5
+        tag: 5.1.17
+        commit: 64b3a91e1461e44cbe763ad2638b27a5b86cd78b
     config-opts:
       - -DCMAKE_BUILD_TYPE=Release
       - -DENABLE_KCM=Off
@@ -146,8 +146,8 @@ modules:
       - type: git
         url: https://github.com/fcitx/fcitx5-anthy
         dest: fcitx5-anthy
-        tag: 5.1.11
-        commit: 76262fffb04b36a628c931cb8cb2c272920be8bb
+        tag: 5.1.12
+        commit: 20ce6935eb6393e3d8a67ddec0ff5ea49ee0195b
       - type: git
         url: https://github.com/fcitx/fcitx5-bamboo
         dest: fcitx5-bamboo
@@ -161,8 +161,8 @@ modules:
       - type: git
         url: https://github.com/fcitx/fcitx5-chinese-addons
         dest: fcitx5-chinese-addons
-        tag: 5.1.15
-        commit: 0a1fdef334f969dc089c6deac7b290777db9bca5
+        tag: 5.1.16
+        commit: 008e2e23bdb953f12193f7109f00bfe52ea6796e
       - type: git
         url: https://github.com/fcitx/fcitx5-hangul
         dest: fcitx5-hangul
@@ -171,13 +171,13 @@ modules:
       - type: git
         url: https://github.com/fcitx/fcitx5-kkc
         dest: fcitx5-kkc
-        tag: 5.1.11
-        commit: 0c8f4be55c027683381807ed6290aed4e3215ea0
+        tag: 5.1.12
+        commit: e009bf20086097747901ad3d072a0a771ab4fe36
       - type: git
         url: https://github.com/fcitx/fcitx5-rime
         dest: fcitx5-rime
-        tag: 5.1.16
-        commit: 62990605fe4380060719f33ca3b13f077feb0565
+        tag: 5.1.17
+        commit: a27838d8aa6afa4ca0dd01a82d25c63acc8007a3
       - type: git
         url: https://github.com/fcitx/fcitx5-sayura
         dest: fcitx5-sayura
@@ -186,8 +186,8 @@ modules:
       - type: git
         url: https://github.com/fcitx/fcitx5-skk
         dest: fcitx5-skk
-        tag: 5.1.11
-        commit: 78bcf9c1d374d40ff9997e8630ea90f91c48ae78
+        tag: 5.1.12
+        commit: 176110dadead7f5ded4270ade22fe0bc96d8db3a
       - type: git
         url: https://github.com/fcitx/fcitx5-table-extra
         dest: fcitx5-table-extra
@@ -201,8 +201,8 @@ modules:
       - type: git
         url: https://github.com/fcitx/fcitx5-unikey
         dest: fcitx5-unikey
-        tag: 5.1.12
-        commit: 304c1964552a01beb9fca1a55407fc091f14761c
+        tag: 5.1.13
+        commit: 10da1299b84c7461e6bee30e296d51bf76327e87
       - type: git
         url: https://github.com/fcitx/fcitx5-zhuyin
         dest: fcitx5-zhuyin
@@ -212,7 +212,7 @@ modules:
         url: https://github.com/fcitx/mozc
         dest: mozc
         disable-submodules: true
-        commit: 91a85938122f4ab8ca855df98daf2acf2cf3cf3c
+        commit: f18c2845d724fcf6bb8c923f127c7fcc5ec9b2ec
       - type: git
         url: https://github.com/openvanilla/fcitx5-mcbopomofo
         tag: 3.1.1
