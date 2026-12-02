@@ -36,8 +36,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/fcitx/xcb-imdkit
-        tag: 1.0.10
-        commit: e3e668f3261ca18ae2f6f0cb50fe8dc3dddcfb67
+        tag: 1.0.11
+        commit: c00ccb02c8590fc6ccd451d08279f1160efed97f
     cleanup:
       - /include
       - /lib/pkgconfig
@@ -104,8 +104,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/fcitx/fcitx5
-        tag: 5.1.24
-        commit: 5094ebb4b44494d250ab54a3d283532d9d3b21dd
+        tag: 5.1.25
+        commit: c8ef7958ef4b34d8005c35506980423fc0a194bc
       - type: file
         url: https://download.fcitx-im.org/data/en_dict-20121020.tar.gz
         sha256: c44a5d7847925eea9e4d2d04748d442cd28dd9299a0b572ef7d91eac4f5a6ceb
@@ -135,8 +135,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/fcitx/fcitx5-configtool
-        tag: 5.1.17
-        commit: 64b3a91e1461e44cbe763ad2638b27a5b86cd78b
+        tag: 5.1.18
+        commit: 3daacc3b183f1d033cad3c61058c65aff0e65a36
     config-opts:
       - -DCMAKE_BUILD_TYPE=Release
       - -DENABLE_KCM=Off
@@ -212,7 +212,7 @@ modules:
         url: https://github.com/fcitx/mozc
         dest: mozc
         disable-submodules: true
-        commit: f18c2845d724fcf6bb8c923f127c7fcc5ec9b2ec
+        commit: a62e5979ba7ed185aec0d6bc8d3c3ea5c0f2eedb
       - type: git
         url: https://github.com/openvanilla/fcitx5-mcbopomofo
         tag: 3.1.1
